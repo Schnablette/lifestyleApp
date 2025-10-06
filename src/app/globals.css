@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: 250 250 250;
+  --foreground: 23 23 23;
+  --primary: 20 184 166;
+  --primary-foreground: 255 255 255;
+  --secondary: 245 245 245;
+  --secondary-foreground: 23 23 23;
+  --accent: 20 184 166;
+  --accent-foreground: 255 255 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: 15 15 15;
+    --foreground: 250 250 250;
+    --primary: 20 184 166;
+    --primary-foreground: 255 255 255;
+    --secondary: 23 23 23;
+    --secondary-foreground: 250 250 250;
+    --accent: 20 184 166;
+    --accent-foreground: 255 255 255;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
