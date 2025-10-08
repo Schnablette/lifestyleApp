@@ -21,7 +21,7 @@ export default function Home() {
         
         <p className="text-xl text-foreground/80 mb-12 max-w-2xl mx-auto">
           Transform your aspirations into achievements. Track your goals, build habits, 
-          and create the life you've always dreamed of.
+          and create the life you&apos;ve always dreamed of.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16">
